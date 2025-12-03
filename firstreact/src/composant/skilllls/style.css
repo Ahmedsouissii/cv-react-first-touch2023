@@ -1,0 +1,8 @@
+.skils{
+    margin: var(--spacing-2) 0;
+   }
+   .skill{
+       display:flex;
+       justify-content:space-between ;
+       align-items: center;
+   }

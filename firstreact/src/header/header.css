@@ -1,0 +1,22 @@
+
+.user{
+
+    text-align: center;
+}
+.header-image{
+border-radius: 50%;
+}
+  .user_infos{
+    text-align: left;
+   
+  }
+  .user_info{
+
+    display: flex;
+
+  }
+ .user_info svg{
+    color:var(--icon-color);
+    margin-right: 1rem;
+
+ }
